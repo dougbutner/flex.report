@@ -14,4 +14,4 @@ XPR Wallet → Alcor Exchange → EASY → Flex Yields.
 
 Bookmark [flex.town](https://flex.town).
 
-Take it EASY. Welcome, Gudasol 🜛
+Take it EASY 🍹

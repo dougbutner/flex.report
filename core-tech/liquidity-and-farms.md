@@ -2,6 +2,8 @@
 
 ![Liquidity & Farms](../assets/heroes/liquidity-farms.png)
 
+December 3, 2026: [swap pool recipient taxation](reflections-and-reflexions.md#swap-pool-recipient-taxation) is back on a full send into Alcor, after [reflections fell 69%](https://docs.google.com/document/d/1fr1I5L8rUY17ESYd0C8yYZUKw-3d0aZzpJmWJEJPptM/edit?usp=sharing). Liquidity locked at the higher ranges was the miss. It goes back on the market, where volume pays holders.
+
 Day-one EASY sat in five date-locked stable pools. The October 24, 2026 Venus window cleared EASY / XMD and moved that liquidity. The other four project pools stay locked. Extra books (XPR, XXRP, METAL, XBTC, and others) sit on Alcor. Prefer **1% fee** pools when you LP. Opt out of tax on the LP account first so deposits and exits are not hit with 2%.
 
 ![Liquidity fee flow](../assets/diagrams/liquidity-fee-flow.png)

@@ -9,7 +9,7 @@ Account, actions, tables. Verify on [XPR explorer](https://explorer.xprnetwork.o
 ## Contract Surface (actions)
 
 - `create`, `issue`, `open`, `close`, `burn`: standard token lifecycle; `burn` (contract-only in practice) reduces supply and the caller’s balance.
-- `transfer`: enforces 2% reflection; fees are skipped for distributions sent by the contract and for banned flexers; Alcor-originated sends avoid adding fees on top of the transfer amount.
+- `transfer`: enforces 2% reflection; fees are skipped for distributions sent by the contract and for banned flexers; a full-balance send is free except into `swap.alcor`, where the fee is charged to the swap.alcor account intentionally to redistribute into reflections; Alcor-originated sends avoid adding fees on top of the transfer amount. See [Swap pool recipient taxation](../core-tech/reflections-and-reflexions.md#swap-pool-recipient-taxation).
 - `distribute`: paginates flexers, shares the reflection pool (≥100 tokens balance + 1K EASY in contracts pending reward pool), then burns the accumulated burn pool.
 - `setconfig`: start key, page limit (≤1000), reflection rate, burn rate (sum ≤100%).
 - `noflexzone`: ban/unban a flexer from fees/reflections (self-ban allowed; unban requires contract auth).
