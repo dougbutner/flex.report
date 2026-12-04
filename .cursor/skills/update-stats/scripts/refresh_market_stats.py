@@ -32,6 +32,8 @@ FLEX = [
             "XPYUSD": "xtokens",
             "XPAX": "xtokens",
             "XUSDT": "xtokens",
+            "USDC": "wrap.alcor",
+            "USDT": "wrap.alcor",
         },
     },
     {
@@ -110,13 +112,15 @@ def fetch_stats() -> dict:
     tok = get("https://proton.alcor.exchange/api/v2/tokens/easy-mon3y")
     pools = get("https://proton.alcor.exchange/api/v2/swap/pools")
 
-    # USD marks for the five backing stables
+    # USD marks for backing stables, including wrap.alcor USDC and USDT
     stable_meta = {
         "XMD": ("xmd.token", "xmd-xmd.token"),
         "XUSDC": ("xtokens", "xusdc-xtokens"),
         "XPYUSD": ("xtokens", "xpyusd-xtokens"),
         "XPAX": ("xtokens", "xpax-xtokens"),
         "XUSDT": ("xtokens", "xusdt-xtokens"),
+        "USDC": ("wrap.alcor", "usdc-wrap.alcor"),
+        "USDT": ("wrap.alcor", "usdt-wrap.alcor"),
     }
     stable_usd = {}
     for sym, (_con, tid) in stable_meta.items():
@@ -157,7 +161,7 @@ def fetch_stats() -> dict:
                 "change24": float(p.get("change24") or 0),
             }
         )
-        # Total USD backing = sum of non-EASY (stable) side across the 5 stables
+        # Total USD backing = sum of non-EASY (stable) side across the backing stables
         osym, ocon = other.get("symbol"), other.get("contract")
         meta = stable_meta.get(osym)
         if meta and meta[0] == ocon:
@@ -483,7 +487,7 @@ def write_markdown(stats: dict) -> None:
         )
     pool_table = "\n".join(rows)
 
-    stable_order = ["XMD", "XUSDC", "XPYUSD", "XPAX", "XUSDT"]
+    stable_order = ["XMD", "XUSDC", "XPYUSD", "XPAX", "XUSDT", "USDC", "USDT"]
     sp = e.get("stable_pools") or {}
     stable_rows = []
     for sym in stable_order:
@@ -513,7 +517,7 @@ Live pulse of EASY on XPR Alcor: liquidity, volume, and pending holder rewards.
 | **EASY price** | **${e['price_usd']:.4f}** (≈{e['price_xpr']:.2f} XPR) |
 | **EASY price in XUSDC** | **{e.get('price_xusdc', e['price_usd']):.6f} XUSDC** |
 | **Total EASY pools TVL** | **{money(e.get('pools_tvl_usd', 0))}** |
-| **Total USD backing (stables)** | **{money(e.get('usd_backing', 0))}** (XMD + XUSDC + XPYUSD + XPAX + XUSDT sides) |
+| **Total USD backing (stables)** | **{money(e.get('usd_backing', 0))}** ({" + ".join(stable_order)} sides) |
 | **Pending holder rewards** | **{e['reflection_pool_easy']:,.2f} EASY** (≈{money(e['reflection_pool_usd'])}) in the reflection pool |
 | **7d volume** | **{money(e['volume_usd_7d'])}** |
 | **30d volume** | **{money(e['volume_usd_30d'])}** |
@@ -654,7 +658,7 @@ USD value of **major** counter-assets sitting in each token’s Alcor pools (not
 | --- | ---: | --- |
 {chr(10).join(backing_rows)}
 
-- **EASY majors:** XMD · XUSDC · XPYUSD · XPAX · XUSDT  
+- **EASY majors:** {" · ".join(FLEX[0]["majors"])}  
 - **WON majors:** EASY · XPR  
 - **MEME majors:** XPR · XUSDC · EASY  
 - **GRAMS majors:** XPAXG  

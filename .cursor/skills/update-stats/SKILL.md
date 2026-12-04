@@ -5,7 +5,7 @@ description: >-
   success-story numbers from XPR Alcor APIs, on-chain mon3y tables, Binance,
   and DefiLlama. Use when the user says "update stats", "refresh stats",
   "update market stats", "update arbitrage", or asks to pull latest EASY/Alcor
-  volume, TVL, price, reflection pool, XMD/XUSDC/XPYUSD/XPAX/XUSDT cross-rates,
+  volume, TVL, price, reflection pool, XMD/XUSDC/XPYUSD/XPAX/XUSDT/USDC/USDT cross-rates,
   or thelake case-study charts into the docs.
 ---
 
@@ -81,7 +81,7 @@ Docs: https://api.alcor.exchange/ and https://docs.alcor.exchange/developers-api
 | Daily pool charts | `GET .../swap/charts?tokenA=easy-mon3y&tokenB=xusdc-xtokens` | Optional; used for longer price/volume series |
 | Reflection pool | RPC `get_table_rows` `code=mon3y` `scope=EASY` `table=stat` | `reflection_pool` asset |
 | Flexer count | RPC page `flexers` table `code=mon3y` `scope=mon3y` | Count rows |
-| Stable arb matrix | Same `.../swap/pools` | Stables: XMD@`xmd.token`, XUSDC/XPYUSD/XPAX/XUSDT@`xtokens`. Prefer deepest EASY↔stable pool per asset by **Stable TVL** (USD value of non-EASY quantity). Cross rate sell→buy = easy_per_sell / easy_per_buy. Do **not** include direct stable↔stable pools section. |
+| Stable arb matrix | Same `.../swap/pools` | Stables: XMD@`xmd.token`, XUSDC/XPYUSD/XPAX/XUSDT@`xtokens`, USDC/USDT@`wrap.alcor`. Prefer deepest EASY↔stable pool per asset by **Stable TVL** (USD value of non-EASY quantity). Cross rate sell→buy = easy_per_sell / easy_per_buy. Do **not** include direct stable↔stable pools section. |
 
 RPC: `https://api.protonnz.com/v1/chain/...` (fallback `https://proton.greymass.com`).
 
@@ -107,9 +107,9 @@ Keep `arbitrage.md` structure:
 
 Do not include a direct stable↔stable pools section.
 
-Coins (fixed order): **XMD, XUSDC, XPYUSD, XPAX, XUSDT** (treat “XUSDX” as XUSDT).
+Coins (fixed order): **XMD, XUSDC, XPYUSD, XPAX, XUSDT, USDC, USDT** (treat “XUSDX” as XUSDT). USDC and USDT are the `wrap.alcor` books (issuer `bridge.alcor`), not the `xtokens` XUSDC / XUSDT books.
 
-Keep `market-stats.md` at-a-glance order: **24h volume** first, then EASY price, EASY price in XUSDC, **Total EASY pools TVL**, **Total USD backing** (sum of XMD+XUSDC+XPYUSD+XPAX+XUSDT sides in EASY pools: not Alcor `tvlUSD`), then rewards / 7d / 30d / flexers / mcap / share. Top pools table includes **TVL + EASY qty + other side**. Add **Stable backing** table (deepest pool each) with stable side USD, EASY in pool, and pool TVL.
+Keep `market-stats.md` at-a-glance order: **24h volume** first, then EASY price, EASY price in XUSDC, **Total EASY pools TVL**, **Total USD backing** (sum of XMD+XUSDC+XPYUSD+XPAX+XUSDT+USDC+USDT sides in EASY pools: not Alcor `tvlUSD`), then rewards / 7d / 30d / flexers / mcap / share. Top pools table includes **TVL + EASY qty + other side**. Add **Stable backing** table (deepest pool each) with stable side USD, EASY in pool, and pool TVL.
 
 ## Page layout rules (ime.money-inspired)
 

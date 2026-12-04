@@ -146,10 +146,11 @@ def easy_usd_on(day: date) -> float:
     by_day = {}
     for c in charts:
         d = str(c.get("_id") or "")[:10]
-        ra = float(c.get("reserveA") or 0)
-        ua = float(c.get("usdReserveA") or 0)
-        if d and ra > 0:
-            by_day[d] = ua / ra
+        # Alcor chart `price` is sqrtPriceX64. Square it for EASY in XUSDC.
+        # Reserve ratios on this endpoint stay stuck at the latest balances.
+        p = c.get("price")
+        if d and p:
+            by_day[d] = (int(p) / 2**64) ** 2
     key = day.isoformat()
     if key in by_day:
         return by_day[key]
@@ -377,22 +378,15 @@ def won_usd_on(day: date) -> float:
     by_day = {}
     for c in charts:
         d = str(c.get("_id") or "")[:10]
-        prices = []
-        for qty_k, usd_k in (("reserveA", "usdReserveA"), ("reserveB", "usdReserveB")):
-            qty = float(c.get(qty_k) or 0)
-            usd = float(c.get(usd_k) or 0)
-            if qty > 0:
-                prices.append(usd / qty)
-        won_px = [p for p in prices if p > 0.05]
-        if d and won_px:
-            by_day[d] = won_px[0]
+        # Same sqrtPriceX64 field. This pair's square is EASY per WON, so invert.
+        p = c.get("price")
+        if d and p:
+            by_day[d] = 1 / (int(p) / 2**64) ** 2
     key = day.isoformat()
-    if key in by_day:
-        return by_day[key]
     prev = [k for k in by_day if k <= key]
-    if not prev:
+    if key not in by_day and not prev:
         raise SystemExit(f"no WON chart price on or before {key}")
-    return by_day[max(prev)]
+    return by_day[key if key in by_day else max(prev)] * easy_usd_on(day)
 
 
 def won_usd_now() -> float:

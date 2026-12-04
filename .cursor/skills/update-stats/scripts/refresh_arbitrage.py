@@ -11,13 +11,15 @@ ROOT = Path(__file__).resolve().parents[4]
 ASSETS = ROOT / "assets"
 UA = {"User-Agent": "Mozilla/5.0 (flex.report update-stats)"}
 
-# User set: XMD, XUSDC, XPYUSD, XPAX, XUSDT (XUSDX → XUSDT)
+# XMD, XUSDC, XPYUSD, XPAX, XUSDT (XUSDX → XUSDT), plus USDC/USDT on wrap.alcor
 STABLES = [
     ("XMD", "xmd.token", "xmd-xmd.token"),
     ("XUSDC", "xtokens", "xusdc-xtokens"),
     ("XPYUSD", "xtokens", "xpyusd-xtokens"),
     ("XPAX", "xtokens", "xpax-xtokens"),
     ("XUSDT", "xtokens", "xusdt-xtokens"),
+    ("USDC", "wrap.alcor", "usdc-wrap.alcor"),
+    ("USDT", "wrap.alcor", "usdt-wrap.alcor"),
 ]
 SYMBOLS = [s[0] for s in STABLES]
 
@@ -110,7 +112,7 @@ def write_heatmap(matrix: list[list[float | None]], updated: str) -> None:
         [[(v - 1.0) * 100 if v is not None else np.nan for v in row] for row in matrix],
         dtype=float,
     )
-    fig, ax = plt.subplots(figsize=(8.5, 7), dpi=150)
+    fig, ax = plt.subplots(figsize=(11, 9), dpi=150)
     fig.patch.set_facecolor("#1a1a1c")
     ax.set_facecolor("#212121")
     # Symmetric scale in percent (not basis points)
@@ -119,7 +121,7 @@ def write_heatmap(matrix: list[list[float | None]], updated: str) -> None:
     im = ax.imshow(data, cmap="RdYlGn", vmin=-lim, vmax=lim)
     ax.set_xticks(range(len(SYMBOLS)))
     ax.set_yticks(range(len(SYMBOLS)))
-    ax.set_xticklabels(SYMBOLS, color="#f2f2f2")
+    ax.set_xticklabels(SYMBOLS, color="#f2f2f2", rotation=30, ha="right")
     ax.set_yticklabels(SYMBOLS, color="#f2f2f2")
     ax.set_xlabel("Buy →", color="#9a9a9a")
     ax.set_ylabel("Sell ↓", color="#9a9a9a")
@@ -138,7 +140,7 @@ def write_heatmap(matrix: list[list[float | None]], updated: str) -> None:
             # Relative luminance → dark text on light cells, light text on dark
             lum = 0.299 * rgba[0] + 0.587 * rgba[1] + 0.114 * rgba[2]
             text_color = "#111111" if lum > 0.55 else "#f7f7f7"
-            ax.text(j, i, label, ha="center", va="center", color=text_color, fontsize=10, fontweight="bold")
+            ax.text(j, i, label, ha="center", va="center", color=text_color, fontsize=8, fontweight="bold")
     cbar = fig.colorbar(im, ax=ax, fraction=0.046)
     cbar.set_label("+/- percent vs peg parity", color="#9a9a9a")
     cbar.ax.yaxis.set_tick_params(color="#9a9a9a")
@@ -206,7 +208,7 @@ def write_markdown(payload: dict) -> None:
 
     md = f"""# Stablecoin Arbitrage (XPR)
 
-Dated cross-rates for selling each of **XMD · XUSDC · XPYUSD · XPAX · XUSDT** into the others on Alcor (XPR Network).
+Dated cross-rates for selling each of **{" · ".join(SYMBOLS)}** into the others on Alcor (XPR Network).
 
 *Snapshot: **{updated}** · Primary path: deepest **EASY**↔stable pools*
 
@@ -242,7 +244,7 @@ Fees, hop slippage, and pool depth can erase small edges. EASY transfer tax (2%)
 
 ## EASY pool anchors
 
-**Stable TVL** = USD value of the non-EASY side only (XMD / XUSDC / XPYUSD / XPAX / XUSDT depth in that pool).
+**Stable TVL** = USD value of the non-EASY side only ({" / ".join(SYMBOLS)} depth in that pool).
 
 | Stable | Pool | EASY per 1 stable | Stable TVL | 24h vol |
 | --- | --- | ---: | ---: | ---: |
