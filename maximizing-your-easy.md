@@ -4,7 +4,7 @@
 
 ## Provide liquidity
 
-Prefer **1% fee** EASY pools. Higher fee on busy books feeds Welcome, Club, MEME buybacks, and the reflection pool.
+Prefer **1% fee** EASY pools. Higher fee on busy books feeds Welcome, Club, MEME, LOAN, METAL, and XPR buybacks, and the reflection pool.
 
 Example (moves with volume): [EASY/XPR](https://alcor.exchange/v/xpr/analytics/pools/4512) · 1% fee · recent ≈14% fee APY (≈$890/day on ≈$24k TVL).
 

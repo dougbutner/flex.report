@@ -69,7 +69,7 @@ The buyback was used to position into new Alcor wraps, USDC and USDT (`wrap.alco
 
 ![Venus buyback loop](assets/diagrams/venus-loop.png)
 
-Between beats: stable-side swap fees buy EASY into the reflection pool (98% of the EASY that comes back). EASY-side fees split 10% Welcome, 25% Club, 10% MEME buyback, 55% reflection pool. See [Liquidity & Farms](core-tech/liquidity-and-farms.md).
+Between beats: stable-side swap fees buy EASY into the reflection pool (98% of the EASY that comes back). EASY-side fees split 10% Welcome, 25% Club, 10% MEME buyback, 10% LOAN, 10% METAL, 10% XPR, 25% reflection pool. See [Liquidity & Farms](core-tech/liquidity-and-farms.md).
 
 ## WON buybacks
 

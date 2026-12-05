@@ -11,7 +11,7 @@
 
 It's no EASY ride. Farm it. Don't ape it as an investment.
 
-10T max. 1% reflection + 1% burn. Hold **1M+**. Pool pays at **10M MEME**. EASY-side pool fees buy MEME into locked `glitch.mon3y`. Contract notes: [MEME (m3m3)](../smart-contracts/meme.md).
+10T max. 1% reflection + 1% burn. Hold **1M+**. Pool pays at **10M MEME**. **10%** of EASY-side pool fees buy MEME into locked `glitch.mon3y`. Contract notes: [MEME (m3m3)](../smart-contracts/meme.md).
 
 ![MEME loop](../assets/diagrams/meme-loop.png)
 

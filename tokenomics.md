@@ -41,8 +41,11 @@ Swap fees on those pools are typically 0.05%-1%.
 - **EASY-side fees**
   - **10%** → [`invite.mon3y`](https://explorer.xprnetwork.org/account/invite.mon3y) (Welcome)
   - **25%** → Contributor Club (`reflections`)
-  - **10%** → MEME buyback into locked [`glitch.mon3y`](https://explorer.xprnetwork.org/account/glitch.mon3y)
-  - **55%** → reflection pool on `mon3y`
+  - **10%** → MEME buyback into locked [`glitch.mon3y`](https://explorer.xprnetwork.org/account/glitch.mon3y) through [EASY / MEME 6990](https://alcor.exchange/v/xpr/analytics/pools/6990)
+  - **10%** → LOAN buyback into [`hands.mon3y`](https://explorer.xprnetwork.org/account/hands.mon3y) through [EASY / LOAN 7074](https://alcor.exchange/v/xpr/analytics/pools/7074)
+  - **10%** → METAL buyback into [`hands.mon3y`](https://explorer.xprnetwork.org/account/hands.mon3y) through [EASY / METAL 5926](https://alcor.exchange/v/xpr/analytics/pools/5926)
+  - **10%** → XPR buyback into [`hands.mon3y`](https://explorer.xprnetwork.org/account/hands.mon3y) through [EASY / XPR 4512](https://alcor.exchange/v/xpr/analytics/pools/4512)
+  - **25%** → reflection pool on `mon3y`
 
 ![Pool fee flow](assets/diagrams/pool-fee-flow.png)
 

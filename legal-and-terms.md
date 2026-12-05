@@ -36,7 +36,7 @@ Proceeds are used to **pay developers**, fund **Contributors Club**, and support
 
 `reflections` houses volunteer reward budget that pays for Contributors Club and EASY Quests, and maintains some liquidity positions. Club budget is determined before each meeting; the rest stays until the next meeting, with small LP adjustments as needed.
 
-Transfer taxes (reflection / burn / team rates on each Flex token) are separate from this protocol fee. See [How it works](how-it-works.md). Pool-fee routing (Welcome / Club / MEME buyback) is documented under [Tokenomics](tokenomics.md).
+Transfer taxes (reflection / burn / team rates on each Flex token) are separate from this protocol fee. See [How it works](how-it-works.md). Pool-fee routing (Welcome / Club / MEME, LOAN, METAL, and XPR buybacks) is documented under [Tokenomics](tokenomics.md).
 
 As always, we do our best and you’ll see that in our track record, including cXc.world and the performance of EASY in the markets.
 

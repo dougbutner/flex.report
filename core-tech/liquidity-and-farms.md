@@ -8,7 +8,7 @@ Day-one EASY sat in five date-locked stable pools. The October 24, 2026 Venus wi
 
 ![Liquidity fee flow](../assets/diagrams/liquidity-fee-flow.png)
 
-`hands.mon3y` routes pool fees. Stable-side fees buy EASY, and **98%** of the EASY that comes back joins the reflection pool. EASY-side fees split **10%** Welcome ([`invite.mon3y`](https://explorer.xprnetwork.org/account/invite.mon3y)), **25%** Contributors Club (`reflections`), **10%** MEME buyback into locked [`glitch.mon3y`](https://explorer.xprnetwork.org/account/glitch.mon3y) through [EASY / MEME 6990](https://alcor.exchange/v/xpr/analytics/pools/6990), and **55%** to the reflection pool on `mon3y`. See [Tokenomics](../tokenomics.md).
+`hands.mon3y` routes pool fees. Stable-side fees buy EASY, and **98%** of the EASY that comes back joins the reflection pool. EASY-side fees split **10%** Welcome ([`invite.mon3y`](https://explorer.xprnetwork.org/account/invite.mon3y)), **25%** Contributors Club (`reflections`), **10%** MEME buyback into locked [`glitch.mon3y`](https://explorer.xprnetwork.org/account/glitch.mon3y) through [EASY / MEME 6990](https://alcor.exchange/v/xpr/analytics/pools/6990), **10%** LOAN through [EASY / LOAN 7074](https://alcor.exchange/v/xpr/analytics/pools/7074), **10%** METAL through [EASY / METAL 5926](https://alcor.exchange/v/xpr/analytics/pools/5926), and **10%** XPR through [EASY / XPR 4512](https://alcor.exchange/v/xpr/analytics/pools/4512). Those three buybacks land on `hands.mon3y`. **25%** goes to the reflection pool on `mon3y`. See [Tokenomics](../tokenomics.md).
 
 Liquidity positions are managed within the `reflections` account and go back to the rewards pool. View them on Alcor anytime by searching `reflections`.
 
