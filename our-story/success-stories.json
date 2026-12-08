@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-06 21:01 UTC",
+  "updated": "2026-12-08 02:42 UTC",
   "start": "2025-11-27",
   "compare_usd": 100.0,
   "examples": [
     {
       "account": "kinship1",
       "first_ts": "2025-11-27T01:12:44.500",
-      "last_refl_ts": "2026-12-06T14:38:21.000",
+      "last_refl_ts": "2026-12-07T17:29:29.000",
       "in_from": {
         "reflections": 1000.0,
-        "mon3y": 346.09969500000057
+        "mon3y": 346.35363800000056
       },
       "n_from": {
         "reflections": 1,
-        "mon3y": 881
+        "mon3y": 882
       },
       "day_one_easy": 1000.0,
-      "reflections_easy": 346.099695,
-      "reflection_payments": 881,
+      "reflections_easy": 346.353638,
+      "reflection_payments": 882,
       "invite_easy": 0.0,
-      "balance_easy": 1346.099695,
+      "balance_easy": 1346.353638,
       "monthly": {
         "2025-11": 7.5827149999999985,
         "2025-12": 47.93594400000001,
@@ -34,44 +34,44 @@
         "2026-09": 10.295554000000005,
         "2026-10": 6.179194,
         "2026-11": 3.597373,
-        "2026-12": 2.042506
+        "2026-12": 2.296449
       },
       "start": "2025-11-27",
       "price_start": 0.011362,
-      "price_now": 0.016186,
-      "days": 374,
-      "qty_gain": 0.3461,
-      "qty_apy": 0.336772,
-      "reflections_usd": 5.6,
-      "balance_usd": 21.79,
+      "price_now": 0.016263,
+      "days": 376,
+      "qty_gain": 0.346354,
+      "qty_apy": 0.334954,
+      "reflections_usd": 5.63,
+      "balance_usd": 21.9,
       "seed_usd_actual": 11.36,
       "compare_usd": 100.0,
       "easy_bought": 8800.895638,
-      "held_easy": 11846.882934,
+      "held_easy": 11849.11786,
       "start_usd": 100.0,
-      "now_usd": 191.76,
-      "usd_gain": 0.917593,
-      "usd_apy": 0.888605,
-      "extrapolated_reflections_easy": 3045.987296
+      "now_usd": 192.7,
+      "usd_gain": 0.927008,
+      "usd_apy": 0.891205,
+      "extrapolated_reflections_easy": 3048.222222
     }
   ],
   "kinship1": {
     "account": "kinship1",
     "first_ts": "2025-11-27T01:12:44.500",
-    "last_refl_ts": "2026-12-06T14:38:21.000",
+    "last_refl_ts": "2026-12-07T17:29:29.000",
     "in_from": {
       "reflections": 1000.0,
-      "mon3y": 346.09969500000057
+      "mon3y": 346.35363800000056
     },
     "n_from": {
       "reflections": 1,
-      "mon3y": 881
+      "mon3y": 882
     },
     "day_one_easy": 1000.0,
-    "reflections_easy": 346.099695,
-    "reflection_payments": 881,
+    "reflections_easy": 346.353638,
+    "reflection_payments": 882,
     "invite_easy": 0.0,
-    "balance_easy": 1346.099695,
+    "balance_easy": 1346.353638,
     "monthly": {
       "2025-11": 7.5827149999999985,
       "2025-12": 47.93594400000001,
@@ -86,46 +86,46 @@
       "2026-09": 10.295554000000005,
       "2026-10": 6.179194,
       "2026-11": 3.597373,
-      "2026-12": 2.042506
+      "2026-12": 2.296449
     },
     "start": "2025-11-27",
     "price_start": 0.011362,
-    "price_now": 0.016186,
-    "days": 374,
-    "qty_gain": 0.3461,
-    "qty_apy": 0.336772,
-    "reflections_usd": 5.6,
-    "balance_usd": 21.79,
+    "price_now": 0.016263,
+    "days": 376,
+    "qty_gain": 0.346354,
+    "qty_apy": 0.334954,
+    "reflections_usd": 5.63,
+    "balance_usd": 21.9,
     "seed_usd_actual": 11.36,
     "compare_usd": 100.0,
     "easy_bought": 8800.895638,
-    "held_easy": 11846.882934,
+    "held_easy": 11849.11786,
     "start_usd": 100.0,
-    "now_usd": 191.76,
-    "usd_gain": 0.917593,
-    "usd_apy": 0.888605,
-    "extrapolated_reflections_easy": 3045.987296
+    "now_usd": 192.7,
+    "usd_gain": 0.927008,
+    "usd_apy": 0.891205,
+    "extrapolated_reflections_easy": 3048.222222
   },
   "gift": {
     "account": "jolly.1won",
     "day": "2025-12-24",
-    "days": 347,
+    "days": 349,
     "easy_seed": 200.0,
-    "easy_refl": 71.686622,
+    "easy_refl": 71.76369,
     "easy_won_flex": 125.610826,
-    "easy_now": 397.297448,
+    "easy_now": 397.374516,
     "won_in": 2.0,
     "won_n": 2,
     "won_now": 2.0,
     "px_easy_then": 0.011975,
-    "px_easy_now": 0.016186,
+    "px_easy_now": 0.016263,
     "px_won_then": 1.201143,
-    "px_won_now": 1.616026,
+    "px_won_now": 1.601879,
     "then_usd": 4.8,
-    "now_usd": 9.66,
-    "usd_gain": 1.014228,
-    "usd_apy": 1.089791,
-    "qty_gain": 0.986487
+    "now_usd": 9.67,
+    "usd_gain": 1.01492,
+    "usd_apy": 1.08173,
+    "qty_gain": 0.986873
   },
   "benchmarks": [
     {
@@ -135,9 +135,9 @@
       "kind": "Flex token",
       "note": "$100 buy, kinship1 reflection rate",
       "start_usd": 100.0,
-      "now_usd": 191.76,
-      "usd_gain": 0.917593,
-      "usd_apy": 0.888605
+      "now_usd": 192.7,
+      "usd_gain": 0.927008,
+      "usd_apy": 0.891205
     },
     {
       "id": "morpho-usdc",
@@ -146,11 +146,11 @@
       "kind": "staked USDC",
       "note": "Morpho Steakhouse USDC on Base",
       "pool": "ba68527f-8ec2-4c55-827a-8f4673ae047c",
-      "last_apy": 0.037988,
+      "last_apy": 0.040593,
       "start_usd": 100.0,
-      "now_usd": 104.66,
-      "usd_gain": 0.046563,
-      "usd_apy": 0.045449
+      "now_usd": 104.68,
+      "usd_gain": 0.046797,
+      "usd_apy": 0.045429
     },
     {
       "id": "comp-usdc",
@@ -159,11 +159,11 @@
       "kind": "staked USDC",
       "note": "Compound III Ethereum",
       "pool": "7da72d09-56ca-4ec5-a45f-59114353e487",
-      "last_apy": 0.02228,
+      "last_apy": 0.022185,
       "start_usd": 100.0,
-      "now_usd": 103.67,
-      "usd_gain": 0.036704,
-      "usd_apy": 0.03583
+      "now_usd": 103.68,
+      "usd_gain": 0.03683,
+      "usd_apy": 0.035758
     },
     {
       "id": "aave-usdc",
@@ -172,11 +172,11 @@
       "kind": "staked USDC",
       "note": "Aave V3 Ethereum supply",
       "pool": "aa70268e-4b52-42bf-a116-608b370f9501",
-      "last_apy": 0.035048,
+      "last_apy": 0.032134,
       "start_usd": 100.0,
-      "now_usd": 103.59,
-      "usd_gain": 0.035915,
-      "usd_apy": 0.03506
+      "now_usd": 103.61,
+      "usd_gain": 0.036097,
+      "usd_apy": 0.035047
     },
     {
       "id": "spark-usdc",
@@ -187,9 +187,9 @@
       "pool": "c5c74dd1-995c-4445-9d84-3e710bad7d52",
       "last_apy": 0.038,
       "start_usd": 100.0,
-      "now_usd": 103.52,
-      "usd_gain": 0.035208,
-      "usd_apy": 0.034371
+      "now_usd": 103.54,
+      "usd_gain": 0.035424,
+      "usd_apy": 0.034394
     },
     {
       "id": "usdc",
@@ -198,24 +198,11 @@
       "kind": "stable",
       "note": "Buy and hold from 2025-11-27",
       "start": 0.9999,
-      "now": 1.00071,
+      "now": 1.00073,
       "start_usd": 100.0,
       "now_usd": 100.08,
-      "usd_gain": 0.00081,
-      "usd_apy": 0.000791
-    },
-    {
-      "id": "bnb",
-      "name": "BNB",
-      "symbol": "BNB",
-      "kind": "blue chip",
-      "note": "Buy and hold from 2025-11-27",
-      "start": 895.74,
-      "now": 462.11,
-      "start_usd": 100.0,
-      "now_usd": 51.59,
-      "usd_gain": -0.484103,
-      "usd_apy": -0.476052
+      "usd_gain": 0.00083,
+      "usd_apy": 0.000806
     },
     {
       "id": "btc",
@@ -224,11 +211,24 @@
       "kind": "blue chip",
       "note": "Buy and hold from 2025-11-27",
       "start": 91333.95,
-      "now": 46671.43,
+      "now": 47211.01,
       "start_usd": 100.0,
-      "now_usd": 51.1,
-      "usd_gain": -0.489002,
-      "usd_apy": -0.480912
+      "now_usd": 51.69,
+      "usd_gain": -0.483095,
+      "usd_apy": -0.47325
+    },
+    {
+      "id": "bnb",
+      "name": "BNB",
+      "symbol": "BNB",
+      "kind": "blue chip",
+      "note": "Buy and hold from 2025-11-27",
+      "start": 895.74,
+      "now": 448.35,
+      "start_usd": 100.0,
+      "now_usd": 50.05,
+      "usd_gain": -0.499464,
+      "usd_apy": -0.489462
     },
     {
       "id": "eth",
@@ -237,11 +237,11 @@
       "kind": "blue chip",
       "note": "Buy and hold from 2025-11-27",
       "start": 3015.23,
-      "now": 1449.5,
+      "now": 1437.23,
       "start_usd": 100.0,
-      "now_usd": 48.07,
-      "usd_gain": -0.519274,
-      "usd_apy": -0.510965
+      "now_usd": 47.67,
+      "usd_gain": -0.523343,
+      "usd_apy": -0.513138
     },
     {
       "id": "sol",
@@ -250,11 +250,11 @@
       "kind": "blue chip",
       "note": "Buy and hold from 2025-11-27",
       "start": 140.85,
-      "now": 62.15,
+      "now": 59.38,
       "start_usd": 100.0,
-      "now_usd": 44.12,
-      "usd_gain": -0.55875,
-      "usd_apy": -0.550223
+      "now_usd": 42.16,
+      "usd_gain": -0.578417,
+      "usd_apy": -0.567876
     },
     {
       "id": "xrp",
@@ -263,11 +263,11 @@
       "kind": "blue chip",
       "note": "Buy and hold from 2025-11-27",
       "start": 2.1999,
-      "now": 0.7764,
+      "now": 0.788,
       "start_usd": 100.0,
-      "now_usd": 35.29,
-      "usd_gain": -0.647075,
-      "usd_apy": -0.63837
+      "now_usd": 35.82,
+      "usd_gain": -0.641802,
+      "usd_apy": -0.631132
     },
     {
       "id": "ada",
@@ -276,11 +276,11 @@
       "kind": "blue chip",
       "note": "Buy and hold from 2025-11-27",
       "start": 0.4331,
-      "now": 0.1292,
+      "now": 0.1284,
       "start_usd": 100.0,
-      "now_usd": 29.83,
-      "usd_gain": -0.701686,
-      "usd_apy": -0.693123
+      "now_usd": 29.65,
+      "usd_gain": -0.703533,
+      "usd_apy": -0.693046
     },
     {
       "id": "dot",
@@ -289,11 +289,11 @@
       "kind": "blue chip",
       "note": "Buy and hold from 2025-11-27",
       "start": 2.337,
-      "now": 0.527,
+      "now": 0.531,
       "start_usd": 100.0,
-      "now_usd": 22.55,
-      "usd_gain": -0.774497,
-      "usd_apy": -0.766501
+      "now_usd": 22.72,
+      "usd_gain": -0.772786,
+      "usd_apy": -0.762952
     }
   ]
 }
