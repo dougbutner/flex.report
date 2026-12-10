@@ -4,23 +4,23 @@
 
 Live pulse of EASY on XPR Alcor: liquidity, volume, and pending holder rewards.
 
-*Last updated: 2026-12-08 23:51 UTC · Sources: [Alcor API](https://api.alcor.exchange/) (`proton.alcor.exchange/api/v2`) + `mon3y` chain tables*
+*Last updated: 2026-12-10 03:50 UTC · Sources: [Alcor API](https://api.alcor.exchange/) (`proton.alcor.exchange/api/v2`) + `mon3y` chain tables*
 
 ## At a glance
 
 | | |
 | --- | --- |
-| **24h volume (all EASY pools)** | **$7,639** |
-| **EASY price** | **$0.0162** (≈10.83 XPR) |
-| **EASY price in XUSDC** | **0.016307 XUSDC** |
-| **Total EASY pools TVL** | **$359,056** |
-| **Total USD backing (stables)** | **$46,582** (XMD + XUSDC + XPYUSD + XPAX + XUSDT + USDC + USDT sides) |
-| **Pending holder rewards** | **973.74 EASY** (≈$15.75) in the reflection pool |
-| **7d volume** | **$169,741** |
-| **30d volume** | **$464,637** |
-| **Flexers (holders on contract)** | **6,099** |
-| **Market cap (fully circulating)** | **$339,591** |
-| **Share of Alcor Proton swap volume (24h)** | **≈7.71%** |
+| **24h volume (all EASY pools)** | **$14,101** |
+| **EASY price** | **$0.0162** (≈10.77 XPR) |
+| **EASY price in XUSDC** | **0.016401 XUSDC** |
+| **Total EASY pools TVL** | **$355,771** |
+| **Total USD backing (stables)** | **$46,867** (XMD + XUSDC + XPYUSD + XPAX + XUSDT + USDC + USDT sides) |
+| **Pending holder rewards** | **984.10 EASY** (≈$15.91) in the reflection pool |
+| **7d volume** | **$162,497** |
+| **30d volume** | **$453,571** |
+| **Flexers (holders on contract)** | **6,100** |
+| **Market cap (fully circulating)** | **$339,570** |
+| **Share of Alcor Proton swap volume (24h)** | **≈7.15%** |
 
 ## Volume
 
@@ -30,9 +30,9 @@ EASY pool volume is the sum of `volumeUSD24` / `volumeUSDWeek` / `volumeUSDMonth
 
 | Window | EASY pools | Rest of Alcor swap | EASY share |
 | --- | ---: | ---: | ---: |
-| 24h | $7,639 | $91,377 | **7.7%** |
-| 7d | $169,741 | $1,124,799 | **13.1%** |
-| 30d | $464,637 | $2,803,084 | **14.2%** |
+| 24h | $14,101 | $183,093 | **7.2%** |
+| 7d | $162,497 | $1,169,605 | **12.2%** |
+| 30d | $453,571 | $2,929,433 | **13.4%** |
 
 ![EASY share of Alcor Proton swap volume](assets/market-easy-share.png)
 
@@ -42,26 +42,26 @@ EASY pool volume is the sum of `volumeUSD24` / `volumeUSDWeek` / `volumeUSDMonth
 
 | Pool | 24h volume | TVL | EASY in pool | Other side | 24h Δ |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| EASY/XUSDC | $2,796 | $64,826 | 3,289,080 EASY | 11,638.46 XUSDC | -2.3% |
-| EASY/XUSDT | $1,245 | $64,840 | 3,309,472 EASY | 11,322.61 XUSDT | +1.0% |
-| EASY/XPR | $1,097 | $12,017 | 157,722 EASY | 6,339,839.30 XPR | -3.0% |
-| EASY/XXRP | $584.43 | $8,055 | 26,999 EASY | 9,615.42 XXRP | -3.0% |
-| EASY/XPYUSD | $522.53 | $64,828 | 3,304,075 EASY | 11,397.65 XPYUSD | -1.1% |
-| EASY/METAL | $487.67 | $3,113 | 144,407 EASY | 8,777.12 METAL | -1.1% |
-| EASY/USDC | $260.32 | $7,533 | 460,492 EASY | 86.20 USDC | -0.1% |
-| EASY/XPAX | $220.62 | $64,844 | 3,291,710 EASY | 11,657.16 XPAX | -0.1% |
+| EASY/XUSDC | $5,572 | $64,823 | 3,279,908 EASY | 11,787.15 XUSDC | +1.2% |
+| EASY/XUSDT | $2,122 | $64,837 | 3,318,938 EASY | 11,169.89 XUSDT | +0.0% |
+| EASY/METAL | $2,038 | $1,033 | 37,646 EASY | 4,813.90 METAL | -0.8% |
+| EASY/XPR | $1,374 | $11,566 | 146,872 EASY | 6,119,090.32 XPR | +0.3% |
+| EASY/USDC | $743.16 | $7,538 | 452,064 EASY | 227.76 USDC | +1.4% |
+| EASY/USDT | $515.05 | $3,404 | 196,415 EASY | 227.85 USDT | +2.7% |
+| EASY/XMD | $388.78 | $7,441 | 459,164 EASY | 17.55 XMD | +1.2% |
+| EASY/XXRP | $368.47 | $7,084 | 36,334 EASY | 8,018.26 XXRP | -1.5% |
 
 ### Stable backing (deepest pool each)
 
 | Pool | Stable side | EASY in pool | Pool TVL |
 | --- | ---: | ---: | ---: |
-| [EASY/XMD](https://alcor.exchange/v/xpr/analytics/pools/4067) | $465.81 XMD | 2,159,217 EASY | $35,382 |
-| [EASY/XUSDC](https://alcor.exchange/v/xpr/analytics/pools/4065) | $11,638 XUSDC | 3,289,080 EASY | $64,826 |
-| [EASY/XPYUSD](https://alcor.exchange/v/xpr/analytics/pools/4068) | $11,398 XPYUSD | 3,304,075 EASY | $64,828 |
-| [EASY/XPAX](https://alcor.exchange/v/xpr/analytics/pools/4070) | $11,614 XPAX | 3,291,710 EASY | $64,844 |
-| [EASY/XUSDT](https://alcor.exchange/v/xpr/analytics/pools/4066) | $11,323 XUSDT | 3,309,472 EASY | $64,840 |
-| [EASY/USDC](https://alcor.exchange/v/xpr/analytics/pools/11807) | $86.20 USDC | 460,492 EASY | $7,533 |
-| [EASY/USDT](https://alcor.exchange/v/xpr/analytics/pools/11808) | $41.63 USDT | 208,028 EASY | $3,406 |
+| [EASY/XMD](https://alcor.exchange/v/xpr/analytics/pools/4067) | $465.30 XMD | 2,159,121 EASY | $35,378 |
+| [EASY/XUSDC](https://alcor.exchange/v/xpr/analytics/pools/4065) | $11,787 XUSDC | 3,279,908 EASY | $64,823 |
+| [EASY/XPYUSD](https://alcor.exchange/v/xpr/analytics/pools/4068) | $11,481 XPYUSD | 3,298,895 EASY | $64,824 |
+| [EASY/XPAX](https://alcor.exchange/v/xpr/analytics/pools/4070) | $11,488 XPAX | 3,299,708 EASY | $64,845 |
+| [EASY/XUSDT](https://alcor.exchange/v/xpr/analytics/pools/4066) | $11,170 XUSDT | 3,318,938 EASY | $64,837 |
+| [EASY/USDC](https://alcor.exchange/v/xpr/analytics/pools/11807) | $227.76 USDC | 452,064 EASY | $7,538 |
+| [EASY/USDT](https://alcor.exchange/v/xpr/analytics/pools/11808) | $227.85 USDT | 196,415 EASY | $3,404 |
 
 Trade: [alcor.exchange/v/xpr/swap](https://alcor.exchange/v/xpr/swap) · Analytics: [EASY token](https://alcor.exchange/v/xpr/analytics/tokens/EASY-mon3y)
 
@@ -69,21 +69,21 @@ Trade: [alcor.exchange/v/xpr/swap](https://alcor.exchange/v/xpr/swap) · Analyti
 
 | | 1D | 1W | 1M |
 | --- | ---: | ---: | ---: |
-| **TVL** | $967,431 | (snapshot) | (snapshot) |
-| **Swap TVL** | $967,431 | - | - |
-| **Swap volume** | $99,016 | $1,294,540 | $3,267,721 |
-| **Spot volume** | $3,992 | $31,335 | $84,061 |
-| **Swap fees** | $458.60 | $6,717 | $16,472 |
-| **DAU (avg)** | ≈431 | ≈452 | ≈377 |
-| **Liquidity pools** | 12,167 | - | - |
-| **Spot pairs** | 1,650 | - | - |
+| **TVL** | $985,183 | (snapshot) | (snapshot) |
+| **Swap TVL** | $985,183 | - | - |
+| **Swap volume** | $197,195 | $1,332,102 | $3,383,004 |
+| **Spot volume** | $3,876 | $32,979 | $73,225 |
+| **Swap fees** | $1,072 | $6,924 | $17,074 |
+| **DAU (avg)** | ≈475 | ≈455 | ≈387 |
+| **Liquidity pools** | 12,190 | - | - |
+| **Spot pairs** | 1,651 | - | - |
 
 ## Holder rewards (on-chain)
 
 | | |
 | --- | --- |
-| Reflection pool (`mon3y` / EASY `stat`) | **973.74 EASY** |
-| Approx. USD | **≈$15.75** |
+| Reflection pool (`mon3y` / EASY `stat`) | **984.10 EASY** |
+| Approx. USD | **≈$15.91** |
 | How it fills | 2% transfer tax into the pool |
 | How it pays | Anyone calls `distribute` → splash to flexers |
 
