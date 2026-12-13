@@ -1,6 +1,6 @@
 # Success Stories
 
-Pics or it didn’t happen. `kinship1` is a live XPR account, not a backtest. *Updated 2026-12-12 06:16 UTC.*
+Pics or it didn’t happen. `kinship1` is a live XPR account, not a backtest. *Updated 2026-12-13 04:58 UTC.*
 
 ![kinship1 reflections case study](assets/reflections-kinship.png)
 
@@ -8,23 +8,23 @@ Pics or it didn’t happen. `kinship1` is a live XPR account, not a backtest. *U
 
 [`kinship1`](https://explorer.xprnetwork.org/account/kinship1) received **1,000.00 EASY** from the `reflections` account on **2025-11-27** (“When things seem hard, Take it EASY”). That seed is the principal. It is not counted as yield. Yield is only inbound transfers from `mon3y`.
 
-**Reflections earned since then:** **346.71 EASY** across **884** payments from `mon3y` (through 2026-12-11).
+**Reflections earned since then:** **346.94 EASY** across **885** payments from `mon3y` (through 2026-12-12).
 
-That is **+34.7% more EASY** on the seed (about **+33.1% APY** on quantity over 380 days). Wallet now: **1,346.71 EASY** (≈**$21.29**).
+That is **+34.7% more EASY** on the seed (about **+33.0% APY** on quantity over 381 days). Wallet now: **1,346.94 EASY** (≈**$21.21**).
 
-The comparison below takes that same reflection rate and applies it to a **$100** buy of EASY on **2025-11-27**, when EASY was **$0.0114**. That buy is **8,800.90 EASY**. After the same reflection rate it is **11,852.21 EASY**, about **$187.41** at **$0.0158**: **+87.4%** vs the $100 (**+82.9% APY** in USD).
+The comparison below takes that same reflection rate and applies it to a **$100** buy of EASY on **2025-11-27**, when EASY was **$0.0114**. That buy is **8,800.90 EASY**. After the same reflection rate it is **11,854.27 EASY**, about **$186.69** at **$0.0157**: **+86.7%** vs the $100 (**+81.9% APY** in USD).
 
 | | |
 | --- | --- |
 | Account | [kinship1](https://explorer.xprnetwork.org/account/kinship1) |
 | Seed (from `reflections`, not yield) | 1,000.00 EASY on 2025-11-27 |
-| Reflections (mon3y → kinship1) | **346.71 EASY** (≈**$5.48** at today’s mark) |
-| Reflection gain (EASY qty) | **+34.7% EASY** · **+33.1% APY** |
+| Reflections (mon3y → kinship1) | **346.94 EASY** (≈**$5.46** at today’s mark) |
+| Reflection gain (EASY qty) | **+34.7% EASY** · **+33.0% APY** |
 | $100 buy on that day | **8,800.90 EASY** at $0.0114 |
-| Same rate, extrapolated bag | **11,852.21 EASY** (≈**$187.41**) |
-| USD bag vs the $100 | **+87.4%** · **+82.9% APY** |
-| Reflection payments | 884 |
-| Wallet now | **1,346.71 EASY** |
+| Same rate, extrapolated bag | **11,854.27 EASY** (≈**$186.69**) |
+| USD bag vs the $100 | **+86.7%** · **+81.9% APY** |
+| Reflection payments | 885 |
+| Wallet now | **1,346.94 EASY** |
 
 ![kinship1 reflections summary](assets/kinship1-reflections-summary.png)
 
@@ -44,11 +44,11 @@ On **2025-12-24**, `printy` sent **200 EASY** once, and **1 WON** twice (**2 WON
 
 | | Gift day | Now |
 | --- | --- | --- |
-| EASY | 200.00 ($2.40) | **397.48** ($6.28) |
-| WON | 2.00 ($2.40) | **2.00** ($3.13) |
-| Together | **$4.80** | **$9.41** |
+| EASY | 200.00 ($2.40) | **397.55** ($6.26) |
+| WON | 2.00 ($2.40) | **2.00** ($3.07) |
+| Together | **$4.80** | **$9.34** |
 
-The EASY count is **+98.7%** higher. The dollars are **+96.2%** higher (**+100.9% APY** over 353 days). The WON count is still 2. WON's pay arrived as **125.61 EASY** through the WON/EASY pool. Holding the EASY added **71.87 EASY** from `mon3y`. No second deposit.
+The EASY count is **+98.8%** higher. The dollars are **+94.6%** higher (**+98.8% APY** over 354 days). The WON count is still 2. WON's pay arrived as **125.61 EASY** through the WON/EASY pool. Holding the EASY added **71.94 EASY** from `mon3y`. No second deposit.
 
 Copy the size, or copy this wallet's size. **100 EASY and 1 WON** is the same kind of gift. This account was given **200 EASY** and **2** transfers of **1 WON**. Set up the wallet. Put a few dollars in their name. Hand them the account.
 
@@ -62,19 +62,19 @@ Buy-and-hold, no leverage, no trading. Coin marks are Binance USDT daily close v
 
 | Rank | Bag | Kind | Value now | USD change | USD APY |
 | ---: | --- | --- | ---: | ---: | ---: |
-| 1 | **EASY (kinship1)** | Flex token | $187.41 | **+87.4%** | +82.9% |
-| 2 | Morpho USDC | staked USDC | $104.74 | +4.7% | +4.5% |
+| 1 | **EASY (kinship1)** | Flex token | $186.69 | **+86.7%** | +81.9% |
+| 2 | Morpho USDC | staked USDC | $104.75 | +4.7% | +4.5% |
 | 3 | Compound USDC | staked USDC | $103.71 | +3.7% | +3.6% |
-| 4 | Aave USDC | staked USDC | $103.65 | +3.6% | +3.5% |
-| 5 | Spark USDC | staked USDC | $103.59 | +3.6% | +3.4% |
-| 6 | USDC (idle) | stable | $100.07 | +0.1% | +0.1% |
-| 7 | Bitcoin | blue chip | $52.03 | -48.0% | -46.6% |
-| 8 | BNB | blue chip | $50.07 | -49.9% | -48.6% |
-| 9 | Ethereum | blue chip | $48.43 | -51.6% | -50.2% |
-| 10 | Solana | blue chip | $41.11 | -58.9% | -57.4% |
-| 11 | XRP | blue chip | $35.46 | -64.5% | -63.1% |
-| 12 | Cardano | blue chip | $29.00 | -71.0% | -69.6% |
-| 13 | Polkadot | blue chip | $23.23 | -76.8% | -75.4% |
+| 4 | Aave USDC | staked USDC | $103.66 | +3.7% | +3.5% |
+| 5 | Spark USDC | staked USDC | $103.60 | +3.6% | +3.4% |
+| 6 | USDC (idle) | stable | $100.05 | +0.1% | 0.0% |
+| 7 | Bitcoin | blue chip | $52.67 | -47.3% | -45.9% |
+| 8 | BNB | blue chip | $50.79 | -49.2% | -47.8% |
+| 9 | Ethereum | blue chip | $48.90 | -51.1% | -49.6% |
+| 10 | Solana | blue chip | $41.06 | -58.9% | -57.4% |
+| 11 | XRP | blue chip | $35.66 | -64.3% | -62.8% |
+| 12 | Cardano | blue chip | $28.68 | -71.3% | -69.8% |
+| 13 | Polkadot | blue chip | $23.41 | -76.6% | -75.1% |
 
 The twelve comparison bags: Bitcoin, Ethereum, XRP, Solana, BNB, Cardano, Polkadot, idle USDC, plus four large USDC supply/savings venues. This is not advice, and a different window can reverse the ranking.
 
