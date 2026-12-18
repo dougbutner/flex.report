@@ -2,7 +2,7 @@
 
 Dated cross-rates for selling each of **XMD · XUSDC · XPYUSD · XPAX · XUSDT · USDC · USDT** into the others on Alcor (XPR Network).
 
-*Snapshot: **2026-12-17 18:09 UTC** · Primary path: deepest **EASY**↔stable pools*
+*Snapshot: **2026-12-18 17:57 UTC** · Primary path: deepest **EASY**↔stable pools*
 
 ## Cross-rate heatmap (+/- percent)
 
@@ -22,38 +22,38 @@ Fees, hop slippage, and pool depth can erase small edges. EASY transfer tax (2%)
 
 | Sell ↓ \ Buy → | XMD | XUSDC | XPYUSD | XPAX | XUSDT | USDC | USDT |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **XMD** | 1.000000 | 0.998948 | 0.987769 | 0.993562 | 0.986338 | 0.994457 | 0.989133 |
-| **XUSDC** | 1.001053 | 1.000000 | 0.988809 | 0.994608 | 0.987377 | 0.995504 | 0.990174 |
-| **XPYUSD** | 1.012383 | 1.011318 | 1.000000 | 1.005865 | 0.998552 | 1.006771 | 1.001381 |
-| **XPAX** | 1.006480 | 1.005421 | 0.994169 | 1.000000 | 0.992729 | 1.000901 | 0.995542 |
-| **XUSDT** | 1.013851 | 1.012785 | 1.001450 | 1.007324 | 1.000000 | 1.008231 | 1.002833 |
-| **USDC** | 1.005574 | 1.004516 | 0.993274 | 0.999100 | 0.991836 | 1.000000 | 0.994646 |
-| **USDT** | 1.010987 | 1.009923 | 0.998621 | 1.004478 | 0.997175 | 1.005383 | 1.000000 |
+| **XMD** | 1.000000 | 0.999934 | 0.980787 | 0.985996 | 0.984635 | 0.971424 | 0.993269 |
+| **XUSDC** | 1.000066 | 1.000000 | 0.980851 | 0.986061 | 0.984700 | 0.971488 | 0.993335 |
+| **XPYUSD** | 1.019590 | 1.019523 | 1.000000 | 1.005311 | 1.003923 | 0.990454 | 1.012727 |
+| **XPAX** | 1.014203 | 1.014136 | 0.994717 | 1.000000 | 0.998619 | 0.985221 | 1.007377 |
+| **XUSDT** | 1.015605 | 1.015538 | 0.996092 | 1.001383 | 1.000000 | 0.986583 | 1.008770 |
+| **USDC** | 1.029417 | 1.029349 | 1.009638 | 1.015001 | 1.013600 | 1.000000 | 1.022488 |
+| **USDT** | 1.006776 | 1.006710 | 0.987433 | 0.992677 | 0.991307 | 0.978006 | 1.000000 |
 
 ### Same matrix as +/- percent vs 1.000
 
 | Sell ↓ \ Buy → | XMD | XUSDC | XPYUSD | XPAX | XUSDT | USDC | USDT |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **XMD** | +0.00 | -0.11 | -1.22 | -0.64 | -1.37 | -0.55 | -1.09 |
-| **XUSDC** | +0.11 | +0.00 | -1.12 | -0.54 | -1.26 | -0.45 | -0.98 |
-| **XPYUSD** | +1.24 | +1.13 | +0.00 | +0.59 | -0.14 | +0.68 | +0.14 |
-| **XPAX** | +0.65 | +0.54 | -0.58 | +0.00 | -0.73 | +0.09 | -0.45 |
-| **XUSDT** | +1.39 | +1.28 | +0.15 | +0.73 | +0.00 | +0.82 | +0.28 |
-| **USDC** | +0.56 | +0.45 | -0.67 | -0.09 | -0.82 | +0.00 | -0.54 |
-| **USDT** | +1.10 | +0.99 | -0.14 | +0.45 | -0.28 | +0.54 | +0.00 |
+| **XMD** | +0.00 | -0.01 | -1.92 | -1.40 | -1.54 | -2.86 | -0.67 |
+| **XUSDC** | +0.01 | +0.00 | -1.91 | -1.39 | -1.53 | -2.85 | -0.67 |
+| **XPYUSD** | +1.96 | +1.95 | +0.00 | +0.53 | +0.39 | -0.95 | +1.27 |
+| **XPAX** | +1.42 | +1.41 | -0.53 | +0.00 | -0.14 | -1.48 | +0.74 |
+| **XUSDT** | +1.56 | +1.55 | -0.39 | +0.14 | +0.00 | -1.34 | +0.88 |
+| **USDC** | +2.94 | +2.93 | +0.96 | +1.50 | +1.36 | +0.00 | +2.25 |
+| **USDT** | +0.68 | +0.67 | -1.26 | -0.73 | -0.87 | -2.20 | +0.00 |
 
 ## Standout legs (this snapshot)
 
-- Sell **XUSDT** → buy **XMD**: **1.013851** (+1.39% vs parity) via EASY
-- Sell **XUSDT** → buy **XUSDC**: **1.012785** (+1.28% vs parity) via EASY
-- Sell **XPYUSD** → buy **XMD**: **1.012383** (+1.24% vs parity) via EASY
-- Sell **XPYUSD** → buy **XUSDC**: **1.011318** (+1.13% vs parity) via EASY
-- Sell **USDT** → buy **XMD**: **1.010987** (+1.10% vs parity) via EASY
-- Sell **XMD** → buy **XUSDT**: **0.986338** (-1.37% vs parity) via EASY
-- Sell **XUSDC** → buy **XUSDT**: **0.987377** (-1.26% vs parity) via EASY
-- Sell **XMD** → buy **XPYUSD**: **0.987769** (-1.22% vs parity) via EASY
-- Sell **XUSDC** → buy **XPYUSD**: **0.988809** (-1.12% vs parity) via EASY
-- Sell **XMD** → buy **USDT**: **0.989133** (-1.09% vs parity) via EASY
+- Sell **USDC** → buy **XMD**: **1.029417** (+2.94% vs parity) via EASY
+- Sell **USDC** → buy **XUSDC**: **1.029349** (+2.93% vs parity) via EASY
+- Sell **USDC** → buy **USDT**: **1.022488** (+2.25% vs parity) via EASY
+- Sell **XPYUSD** → buy **XMD**: **1.019590** (+1.96% vs parity) via EASY
+- Sell **XPYUSD** → buy **XUSDC**: **1.019523** (+1.95% vs parity) via EASY
+- Sell **XMD** → buy **USDC**: **0.971424** (-2.86% vs parity) via EASY
+- Sell **XUSDC** → buy **USDC**: **0.971488** (-2.85% vs parity) via EASY
+- Sell **USDT** → buy **USDC**: **0.978006** (-2.20% vs parity) via EASY
+- Sell **XMD** → buy **XPYUSD**: **0.980787** (-1.92% vs parity) via EASY
+- Sell **XUSDC** → buy **XPYUSD**: **0.980851** (-1.91% vs parity) via EASY
 
 ## EASY pool anchors
 
@@ -61,21 +61,21 @@ Fees, hop slippage, and pool depth can erase small edges. EASY transfer tax (2%)
 
 | Stable | Pool | EASY per 1 stable | Stable TVL | 24h vol |
 | --- | --- | ---: | ---: | ---: |
-| XMD | [4067](https://alcor.exchange/v/xpr/analytics/pools/4067) | 62.5949 | $479 | $462 |
-| XUSDC | [4065](https://alcor.exchange/v/xpr/analytics/pools/4065) | 62.6608 | $11,062 | $9,533 |
-| XPYUSD | [4068](https://alcor.exchange/v/xpr/analytics/pools/4068) | 63.3700 | $10,760 | $845 |
-| XPAX | [4070](https://alcor.exchange/v/xpr/analytics/pools/4070) | 63.0005 | $10,901 | $691 |
-| XUSDT | [4066](https://alcor.exchange/v/xpr/analytics/pools/4066) | 63.4619 | $10,726 | $1,586 |
-| USDC | [11807](https://alcor.exchange/v/xpr/analytics/pools/11807) | 62.9438 | $253 | $658 |
-| USDT | [11808](https://alcor.exchange/v/xpr/analytics/pools/11808) | 63.2826 | $198 | $3,514 |
+| XMD | [4067](https://alcor.exchange/v/xpr/analytics/pools/4067) | 62.1138 | $469 | $226 |
+| XUSDC | [4065](https://alcor.exchange/v/xpr/analytics/pools/4065) | 62.1179 | $11,288 | $3,197 |
+| XPYUSD | [4068](https://alcor.exchange/v/xpr/analytics/pools/4068) | 63.3306 | $10,776 | $111 |
+| XPAX | [4070](https://alcor.exchange/v/xpr/analytics/pools/4070) | 62.9960 | $10,903 | $5 |
+| XUSDT | [4066](https://alcor.exchange/v/xpr/analytics/pools/4066) | 63.0831 | $10,886 | $853 |
+| USDC | [11807](https://alcor.exchange/v/xpr/analytics/pools/11807) | 63.9410 | $125 | $347 |
+| USDT | [11808](https://alcor.exchange/v/xpr/analytics/pools/11808) | 62.5347 | $395 | $1,205 |
 
 ### Alcor mark prices
 
 | Stable | usd_price |
 | --- | ---: |
-| XMD | $0.9953 |
+| XMD | $0.9721 |
 | XUSDC | $1.0000 |
-| XPYUSD | $1.0000 |
+| XPYUSD | $0.9999 |
 | XPAX | $0.9961 |
 | XUSDT | $1.0000 |
 | USDC | $1.0000 |
