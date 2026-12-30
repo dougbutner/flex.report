@@ -54,18 +54,18 @@ Live depth: [Market Stats](market-stats.md). Venus unlocks (one pool at a time):
 ## Flex family (all tokens)
 
 <!-- LIVE:FLEX-TOKENOMICS -->
-*Live snapshot: **2026-12-29 20:33 UTC** · Alcor + chain `stat` tables*
+*Live snapshot: **2026-12-30 19:59 UTC** · Alcor + chain `stat` tables*
 
 ### Supply (all Flex tokens)
 
 | Token | Circulating Supply | Max Supply | Price (USD) |
 | --- | ---: | ---: | ---: |
-| **EASY** | 21M | 21M | $0.015572 |
-| **WON** | 1M | 1M | $1.519887 |
+| **EASY** | 21M | 21M | $0.015445 |
+| **WON** | 1M | 1M | $1.495049 |
 | **MEME** | 9.974T | 10T | $0.000000 |
-| **GRAMS** | 1B | 1B | $113.447046 |
+| **GRAMS** | 1B | 1B | $112.949775 |
 
-**MEME burned:** **0.26%** of max supply (25.838B of 10T burned; circulating 9.974T).
+**MEME burned:** **0.26%** of max supply (25.848B of 10T burned; circulating 9.974T).
 
 ### Fee rates
 
@@ -82,10 +82,10 @@ USD value of **major** counter-assets sitting in each token’s Alcor pools (not
 
 | Token | Total major backing | Breakdown |
 | --- | ---: | --- |
-| **EASY** | **$45,326** | XMD $1,570, XUSDC $11,492, XPYUSD $9,951, XPAX $10,459, XUSDT $10,752, USDC $867.84, USDT $233.41 |
-| **WON** | **$2,109** | EASY $2,039, XPR $70.08 |
-| **MEME** | **$1,442** | XPR $771.17, XUSDC $210.30, EASY $460.23 |
-| **GRAMS** | **$930.41** | XPAXG $930.41 |
+| **EASY** | **$45,116** | XMD $1,567, XUSDC $11,363, XPYUSD $10,015, XPAX $10,465, XUSDT $10,202, USDC $1,200, USDT $303.50 |
+| **WON** | **$2,090** | EASY $2,019, XPR $71.03 |
+| **MEME** | **$1,441** | XPR $772.58, XUSDC $209.87, EASY $458.22 |
+| **GRAMS** | **$926.34** | XPAXG $926.34 |
 
 - **EASY majors:** XMD · XUSDC · XPYUSD · XPAX · XUSDT · USDC · USDT  
 - **WON majors:** EASY · XPR  
